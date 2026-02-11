@@ -13,12 +13,12 @@ A clean and responsive calculator web application built with **React** and **Vit
 
 ## Tech Stack
 
-| Technology | Purpose |
-|---|---|
+| Technology                     | Purpose                                               |
+| ------------------------------ | ----------------------------------------------------- |
 | [React 19](https://react.dev/) | UI library for building the component-based interface |
-| [Vite 7](https://vite.dev/) | Fast build tool with Hot Module Replacement (HMR) |
-| [ESLint](https://eslint.org/) | Code linting and quality enforcement |
-| CSS3 (Custom Properties) | Styling with CSS variables for a consistent theme |
+| [Vite 7](https://vite.dev/)    | Fast build tool with Hot Module Replacement (HMR)     |
+| [ESLint](https://eslint.org/)  | Code linting and quality enforcement                  |
+| CSS3 (Custom Properties)       | Styling with CSS variables for a consistent theme     |
 
 ## Project Structure
 
@@ -91,15 +91,9 @@ The application is built around a single `App` component that manages two pieces
 
 Key functions:
 
-| Function | Description |
-|---|---|
+| Function            | Description                                                         |
+| ------------------- | ------------------------------------------------------------------- |
 | `updateCalc(value)` | Appends a digit or operator to the expression with input validation |
-| `createDigits()` | Dynamically generates digit buttons (1-9) |
-| `calculate()` | Evaluates the full expression and updates the display |
-| `deleteLast()` | Removes the last character from the current expression |
-
-The UI is split into three sections: a **display** area showing the current expression and live result, an **operators** row with arithmetic operators and the delete button, and a **digits** grid containing number buttons, the decimal point, and the equals button.
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
+| `createDigits()`    | Dynamically generates digit buttons (1-9)                           |
+| `calculate()`       | Evaluates the full expression and updates the display               |
+| `deleteLast()`      | Removes the last character from the current expression              |
